@@ -14,7 +14,7 @@ let getJohnProfile = () => {
 // Start coding here
 async function logJohnProfile() {
     try {
-      const result = await getJohnProfile();
+      const profile = await getJohnProfile();
     } catch (error){
       console.log(error);
     }
